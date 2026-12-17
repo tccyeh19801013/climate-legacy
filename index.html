@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>氣候競賽傳承站</title>
+<meta name="description" content="看四隊學長姐的決賽報告，回答評審問過的問題，留下你的想法。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="主選單"><a href="#top"><b>氣候競賽傳承站</b></a><div><a href="#works">看作品</a><a href="#judge">評審問你</a><a href="#check">題目健檢</a><a href="#next">接下一棒</a><a href="#wall">留言牆</a></div></nav>
+
+<header id="top">
+  <svg class="sea" viewBox="0 0 1440 760" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17808a"/><stop offset="1" stop-color="#07363f"/></linearGradient>
+      <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#35525c"/><stop offset=".45" stop-color="#8fa9ab"/><stop offset="1" stop-color="#eef1e6"/></linearGradient>
+      <g id="fish">
+        <path d="M392 92c30-22 52-46 88-52-12 24-16 38-16 56s6 34 20 58c-38-8-62-28-92-46z" fill="#3d5b64"/>
+        <path d="M196 34c20-26 34-32 50-34 0 16 4 28 16 42zM316 50c14-18 26-24 40-26-2 14 2 24 12 36z" fill="#3d5b64"/>
+        <path d="M0 102C34 54 112 28 204 32c84 4 150 34 200 62-46 42-116 70-204 70C104 164 30 142 0 102z" fill="url(#f)"/>
+        <path d="M112 44c-16 34-16 76 2 112" fill="none" stroke="#2c474f" stroke-width="4" opacity=".55"/>
+        <path d="M130 66c90-12 170-2 250 24M128 84c90-10 170 0 256 12M128 102c90-6 170 0 250 2" stroke="#35525c" stroke-width="3" opacity=".32" fill="none"/>
+        <path d="M132 100c32-2 54 8 68 26-28 6-54 0-68-26zM196 162c10 20 24 26 40 28 0-14 4-22 10-32z" fill="#5d7a80"/>
+        <circle cx="54" cy="84" r="13" fill="#f4f1dc"/><circle cx="52" cy="84" r="7" fill="#10262c"/><path d="M4 106c14 4 24 4 34 0" stroke="#2c474f" stroke-width="3" fill="none"/>
+      </g>
+    </defs>
+    <rect width="1440" height="760" fill="url(#w)"/>
+    <path d="M0 0h1440v44c-120 34-240-24-360 0s-240 34-360 0-240-24-360 4S120 70 0 40z" fill="#57b1b3" opacity=".55"/>
+    <path d="M760 0 620 760h190L900 0zM1130 0l-40 760h210L1250 0z" fill="#a8e0d8" opacity=".08"/>
+    <g opacity=".28"><use href="#fish" transform="translate(760 120) scale(.42)"/><use href="#fish" transform="translate(1010 80) scale(.36)"/><use href="#fish" transform="translate(1210 160) scale(.4)"/><use href="#fish" transform="translate(800 660) scale(.4)"/></g>
+    <g class="mid"><use href="#fish" transform="translate(1110 560) scale(.66)"/></g>
+    <g class="near"><use href="#fish" transform="translate(812 270) scale(1.2)"/></g>
+  </svg>
+  <div class="hero"><div>
+    <h1>烏魚不再來，<br>跟你有什麼關係？</h1>
+    <p>這是決賽評審留給大家的問題。先選答案，再看看學長姐怎麼把氣候變遷變成自己的題目。</p>
+    <div id="poll" role="group" aria-label="投票"></div>
+    <div id="pollNote" aria-live="polite"></div>
+  </div></div>
+</header>
+<p id="demo" hidden>示範模式：留言和投票只會存在這台電腦的瀏覽器裡。</p>
+
+<main>
+<section id="works">
+  <h2>四隊的決賽報告</h2>
+  <p class="lead">115 年度屏東縣氣候變遷青年創意實作競賽，高中組。影片都有中英雙語字幕。</p>
+  <div id="tabs" role="tablist" aria-label="選擇隊伍"></div>
+  <div id="work" role="tabpanel"></div>
+</section>
+
+<section id="judge">
+  <h2>換你上場：評審問你，你怎麼答？</h2>
+  <p class="lead">題目改寫自決賽當天的提問。先寫下自己的答案，再看當時的回答和改進方向。</p>
+  <div class="quiz"><div id="qlist" role="group" aria-label="選擇題目"></div><div id="qbox"></div></div>
+</section>
+
+<section id="check">
+  <h2>幫你的題目做健檢</h2>
+  <p class="lead">三位評審的建議整理成 8 項。做到的打勾，沒打勾的就是接下來要補的。</p>
+  <div class="checkup"><form id="checks"></form><div id="result" aria-live="polite"></div></div>
+</section>
+
+<section id="next">
+  <h2>還沒做完的事，等你接下一棒</h2>
+  <p class="lead">選一件你有興趣的，留言告訴大家你打算怎麼做。</p>
+  <div id="relay"></div>
+</section>
+
+<section id="wall">
+  <h2>傳承留言牆</h2>
+  <p class="lead">問問題、給建議，或留下你的新點子。留言經老師確認後才會公開。</p>
+  <div class="board">
+    <form id="form" novalidate>
+      <h3 id="formTitle">寫下留言</h3>
+      <div id="replying" hidden><span></span><button type="button" class="link" id="cancelReply">取消回覆</button></div>
+      <label for="type">想說什麼</label>
+      <select id="type"><option>給學弟妹一句話</option><option>我想問學長姐</option><option>我的新點子</option><option>我想接著做</option></select>
+      <label for="team">關於哪一隊</label>
+      <select id="team"><option value="">不指定</option></select>
+      <div class="two"><div><label for="nick">暱稱</label><input id="nick" maxlength="12" autocomplete="off" placeholder="請勿用本名"></div>
+      <div><label for="role">身分</label><select id="role"><option>學生</option><option>參賽學長姐</option><option>老師</option><option>校友</option><option>家長</option><option>其他</option></select></div></div>
+      <label for="text">內容</label>
+      <textarea id="text" rows="5" maxlength="300"></textarea><small id="count">0 / 300 字</small>
+      <input id="website" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">送出留言</button>
+      <p id="status" role="status"></p>
+    </form>
+    <div><div id="filters" role="group" aria-label="篩選留言"></div><div id="messages"></div></div>
+  </div>
+</section>
+</main>
+<footer><p><b>請保護自己和別人</b>：留言請用暱稱，不要留下本名、電話或社群帳號。影片中的學生姓名已消音或模糊處理。</p><p>「當時的回答」和「可以怎麼改進」依決賽錄影整理改寫，不是逐字引用。</p></footer>
+<script src="config.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
